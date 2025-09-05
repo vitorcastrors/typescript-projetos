@@ -1,0 +1,6 @@
+.header {
+  background-color: var(--color-grey);
+  color: var(--color-cyan);
+  text-align: center;
+  padding: 1em;
+}

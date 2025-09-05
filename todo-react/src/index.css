@@ -1,0 +1,15 @@
+:root {
+  --color-blue: #43A6E8;
+  --color-cyan: #27deeb;
+  --color-grey: #1e2020;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Helvetica;
+}
+
+.hide {
+  display: none !important;
+}
