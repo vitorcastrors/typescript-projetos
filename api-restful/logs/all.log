@@ -1,0 +1,265 @@
+2025-09-06 10:32:21 - [32minfo[39m: 
+2025-09-06 10:32:24 - [32minfo[39m: [32mApli[39m
+2025-09-06 10:32:31 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:32:33 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:32:57 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:33:28 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:33:28 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:34:02 - [31merror[39m: [31mNão foi possível conectar![39m
+2025-09-06 10:34:02 - [31merror[39m: [31mErro: Error: querySrv ENOTFOUND _mongodb._tcp.cluster0.33dzyz.mongodb.net[39m
+2025-09-06 10:34:02 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:34:09 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:34:09 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:34:17 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:34:17 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:34:58 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:34:58 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:35:29 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:35:29 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:35:34 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:35:34 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:35:41 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:35:41 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:35:44 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:35:44 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:35:50 - [31merror[39m: [31mNão foi possível conectar![39m
+2025-09-06 10:35:55 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:35:55 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:42:54 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:42:54 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:43:27 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:43:27 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:44:08 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:44:08 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:44:14 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:44:14 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:44:17 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:44:17 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:44:53 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:44:53 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:44:56 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:44:56 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:45:46 - [35mhttp[39m: [35mGET /api/test 200 12 - 1.879 ms[39m
+[35m[39m
+2025-09-06 10:53:52 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:53:52 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:54:06 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:54:06 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:55:57 - [35mhttp[39m: [35mPOST /api//movie 404 150 - 2.686 ms[39m
+[35m[39m
+2025-09-06 10:56:10 - [35mhttp[39m: [35mPOST /api/movie 200 22 - 1.626 ms[39m
+[35m[39m
+2025-09-06 10:56:57 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:56:57 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:57:10 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:57:10 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:57:23 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:57:23 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:57:31 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:57:31 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:57:33 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:57:33 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:57:40 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:57:40 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:57:47 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:57:47 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:57:50 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:57:50 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:57:58 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:57:58 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:58:00 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:58:00 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:58:04 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:58:04 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:58:26 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 10:58:26 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 10:59:00 - [35mhttp[39m: [35mPOST /api/movie 201 155 - 52.634 ms[39m
+[35m[39m
+2025-09-06 11:14:35 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:14:35 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:14:44 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:14:44 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:14:52 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:14:52 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:15:07 - [35mhttp[39m: [35mPOST /api/movie 201 153 - 51.034 ms[39m
+[35m[39m
+2025-09-06 11:37:55 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:37:55 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:37:56 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:37:56 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:38:57 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:38:57 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:39:16 - [35mhttp[39m: [35mPOST /api/movie 422 41 - 4.761 ms[39m
+[35m[39m
+2025-09-06 11:39:41 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:39:41 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:39:44 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:39:44 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:39:47 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:39:47 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:39:53 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:39:53 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:39:58 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:39:58 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:40:12 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:40:12 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:40:15 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:40:15 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:40:25 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:40:25 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:40:39 - [35mhttp[39m: [35mPOST /api/movie 422 60 - 4.996 ms[39m
+[35m[39m
+2025-09-06 11:40:53 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:40:53 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:41:04 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:41:04 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:41:07 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:41:07 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:41:18 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:41:18 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:41:57 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 11:41:57 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 11:42:37 - [35mhttp[39m: [35mPOST /api/movie 422 93 - 4.280 ms[39m
+[35m[39m
+2025-09-06 11:42:41 - [35mhttp[39m: [35mPOST /api/movie 422 45 - 1.106 ms[39m
+[35m[39m
+2025-09-06 12:08:30 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:08:30 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:08:43 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:08:43 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:08:54 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:08:54 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:09:07 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:09:07 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:09:13 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:09:13 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:09:22 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:09:22 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:09:24 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:09:24 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:10:05 - [35mhttp[39m: [35mPOST /api/movie - - - - ms[39m
+[35m[39m
+2025-09-06 12:10:29 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:10:29 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:10:37 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:10:37 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:10:53 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:10:53 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:10:59 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:10:59 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:11:02 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:11:02 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:11:05 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:11:05 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:11:16 - [35mhttp[39m: [35mPOST /api/movie 422 78 - 4.438 ms[39m
+[35m[39m
+2025-09-06 12:12:59 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:12:59 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:13:05 - [35mhttp[39m: [35mPOST /api/movie 422 147 - 4.585 ms[39m
+[35m[39m
+2025-09-06 12:13:57 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:13:57 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:14:01 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:14:01 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:15:39 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:15:39 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:15:44 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:15:44 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:15:45 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:15:45 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:15:50 - [35mhttp[39m: [35mPOST /api/movie 422 198 - 4.713 ms[39m
+[35m[39m
+2025-09-06 12:19:36 - [35mhttp[39m: [35mPOST /api/movie 422 154 - 1.459 ms[39m
+[35m[39m
+2025-09-06 12:21:02 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:21:02 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:23:34 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:23:34 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:23:36 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:23:36 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:26:54 - [35mhttp[39m: [35mPOST /api/movie 201 434 - 56.017 ms[39m
+[35m[39m
+2025-09-06 12:28:43 - [35mhttp[39m: [35mPOST /api//movie/68bc52be68d355ad990bc7eb 404 175 - 1.252 ms[39m
+[35m[39m
+2025-09-06 12:29:59 - [35mhttp[39m: [35mPOST /api//movie/68bc52be68d355ad990bc7eb 404 175 - 0.398 ms[39m
+[35m[39m
+2025-09-06 12:30:40 - [35mhttp[39m: [35mPOST /api//movie/68bc41eb3e1612a5ac2ca1a5 404 175 - 0.268 ms[39m
+[35m[39m
+2025-09-06 12:30:54 - [35mhttp[39m: [35mGET /api//movie/68bc52be68d355ad990bc7eb 404 174 - 0.356 ms[39m
+[35m[39m
+2025-09-06 12:31:19 - [35mhttp[39m: [35mGET /api//movie/68bc52be68d355ad990bc7eb 404 174 - 0.255 ms[39m
+[35m[39m
+2025-09-06 12:33:24 - [35mhttp[39m: [35mPOST /api/movie 201 455 - 48.395 ms[39m
+[35m[39m
+2025-09-06 12:33:34 - [35mhttp[39m: [35mGET /api//movie/68bc52be68d355ad990bc7eb 404 174 - 0.243 ms[39m
+[35m[39m
+2025-09-06 12:33:54 - [35mhttp[39m: [35mGET /api//movie/68bc52be68d355ad990bc7eb 404 174 - 0.401 ms[39m
+[35m[39m
+2025-09-06 12:37:14 - [35mhttp[39m: [35mGET /api/movie/68bc52be68d355ad990bc7eb 404 32 - 34.679 ms[39m
+[35m[39m
+2025-09-06 12:38:01 - [35mhttp[39m: [35mGET /api/movie/68bc544468d355ad990bc7ed 200 455 - 67.749 ms[39m
+[35m[39m
+2025-09-06 12:38:46 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:38:46 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:39:44 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:39:44 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:40:16 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:40:16 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:40:21 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:40:21 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:41:01 - [35mhttp[39m: [35mGET /api/movie 200 767 - 45.401 ms[39m
+[35m[39m
+2025-09-06 12:41:49 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:41:49 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:42:48 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:42:48 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:44:15 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:44:15 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:44:19 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:44:19 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:44:25 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:44:25 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:44:29 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:44:29 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:44:43 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:44:43 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:44:51 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:44:51 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:44:53 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:44:53 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:44:58 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:44:58 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:47:02 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:47:02 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:47:08 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:47:08 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:47:15 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:47:15 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:49:32 - [35mhttp[39m: [35mDELETE /api/movie/68bc41eb3e1612a5ac2ca1a5 404 176 - 2.265 ms[39m
+[35m[39m
+2025-09-06 12:50:10 - [35mhttp[39m: [35mDELETE /api//movie/68bc41eb3e1612a5ac2ca1a5 404 177 - 0.481 ms[39m
+[35m[39m
+2025-09-06 12:51:23 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:51:23 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:51:25 - [35mhttp[39m: [35mDELETE /api//movie/68bc41eb3e1612a5ac2ca1a5 404 177 - 2.103 ms[39m
+[35m[39m
+2025-09-06 12:51:30 - [35mhttp[39m: [35mDELETE /api/movie/68bc41eb3e1612a5ac2ca1a5 201 37 - 88.171 ms[39m
+[35m[39m
+2025-09-06 12:51:35 - [35mhttp[39m: [35mDELETE /api/movie/68bc41eb3e1612a5ac2ca1a5 404 32 - 33.723 ms[39m
+[35m[39m
+2025-09-06 12:53:43 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:53:43 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:53:59 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:53:59 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:54:24 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:54:24 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:55:24 - [35mhttp[39m: [35mPATCH /api/movie/68bc41eb3e1612a5ac2ca1a5 404 32 - 38.661 ms[39m
+[35m[39m
+2025-09-06 12:57:04 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:57:04 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:57:08 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:57:08 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:57:34 - [32minfo[39m: [32mConectou ao banco de dados![39m
+2025-09-06 12:57:34 - [32minfo[39m: [32mAplicação rodando na porta: 3000[39m
+2025-09-06 12:59:52 - [35mhttp[39m: [35mPATCH /api/movie/68bc544468d355ad990bc7ed 200 326 - 84.839 ms[39m
+[35m[39m
